@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<body>
+    <header id="header-principal">
+        <a href="index.html"> <img id="logo" src="images/logo.png" alt="logo"></a>
+        <nav id="navegacion">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="store.html" class="nav-link">Tienda</a>
+            <a href="comparison.html" class="nav-link active">Comparar</a>
+            <a href="cart.html" class="nav-link">Carrito</a>
+        </nav>
+
+        <div id="seccion-derecha">
+            <div id="idioma">
+                <button id="es">ES</button>
+                <button id="eu">EU</button>
+            </div>
+            <div id="iconos">
+                <img src="images/lupa.svg" alt="lupa">
+                <img src="images/carro.svg" alt="carro">
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="comparador">
+            <header>
+                <h1>Comparar Productos</h1>
+                <p>Encuentra la sartén perfecta comparando características</p>
+            </header>
+            <div id="comparador-grid">
+                <div class="fila">
+                    <div class="atributo-producto">Producto</div>
+                    <div>
+                        <img src="images/antiadherente.png" alt="antiadherente">
+                        <h3>Sartén Antiadherente Pro</h3>
+                    </div>
+                    <div>
+                        <img src="images/hierro.png" alt="hierro">
+                        <h3>Sartén Acero Inoxidable</h3>
+                    </div>
+                    <div>
+                        <img src="images/inox.png" alt="inox">
+                        <h3>Sartén Hierro Fundido</h3>
+                    </div>
+                </div>
+                <div class="fila">
+                    <div class="atributo-producto">Precio</div>
+                    <p class="precio">79,00 €</p>
+                    <p class="precio">89,00 €</p>
+                    <p class="precio">69,00 €</p>
+                </div>
+                <div class="fila">
+                    <div class="atributo-producto">Material</div>
+                    <p>Aluminio forjado</p>
+                    <p>Hierro Fundido</p>
+                    <p>Acero Inoxidable 18/10</p>
+                </div>
+                <div class="fila">
+                    <div class="atributo-producto">Diámetro</div>
+                    <p>28 cm</p>
+                    <p>26 cm</p>
+                    <p>24 cm</p>
+                </div>
+                <div class="fila">
+                    <div class="atributo-producto">Peso</div>
+                    <p>0,9 kg</p>
+                    <p>3,2 kg</p>
+                    <p>1,1 kg</p>
+                </div>
+                <div class="fila">
+                    <div class="atributo-producto">Compatibilidad</div>
+                    <p>Gas Vitro Inducción</p>
+                    <p>Gas Vitro Inducción Horno</p>
+                    <p>Gas Vitro Inducción</p>
+                </div>
+                <div class="fila">
+                    <div class="atributo-producto">Apto lavavajillas</div>
+                    <p class="check-lavavajilla"><i class="fa-solid fa-circle-check"></i> Sí</p>
+                    <p class="check-lavavajilla"><i class="fa-solid fa-circle-xmark"></i> No</p>
+                    <p class="check-lavavajilla"><i class="fa-solid fa-circle-check"></i> Sí</p>
+                </div>
+                <div class="fila">
+                    <div class="atributo-producto">Garantía</div>
+                    <p>2 años</p>
+                    <p>25 años</p>
+                    <p>10 años</p>
+                </div>
+                <div class="fila">
+                    <div class="atributo-producto">Valoración</div>
+                    <p>★★★★★ (124)</p>
+                    <p>★★★★★ (89)</p>
+                    <p>★★★★☆ (56)</p>
+                </div>
+                <div class="fila">
+                    <div class="atributo-producto">Acciones</div>
+                    <div class="ver-producto">Ver Producto <a href="product.html"><i class="fa-solid fa-cart-shopping"></i></a></div>
+                    <div class="ver-producto">Ver Producto <a href="product.html"><i class="fa-solid fa-cart-shopping"></i></a></div>
+                    <div class="ver-producto">Ver Producto <a href="product.html"><i class="fa-solid fa-cart-shopping"></i></a></div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+   <footer>
+        <div id="footer-contenido">
+            <section id="footer-tienda">
+                <h2 id="encabezado-footer-tienda">Palmatoledo</h2>
+                <p>Tienda especializada en sartenes y menaje de cocina de alta <br>
+                    gama. Pasión por la gastronomía desde el corazón de Araba.
+                </p>
+                <div id="footer-redes-sociales">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </section>
+            <section id="footer-categorias">
+                <h2 class="encabezado-footer">Categorías</h2>
+                <a href="#">Antiadherente</a>
+                <a href="#">Acero Inoxidable</a>
+                <a href="#">Hierro Fundido</a>
+                <a href="#">Blog y Recetas</a>
+            </section>
+            <section id="footer-contacto">
+                <h2 class="encabezado-footer">Contacto</h2>
+                <p><i class="fa-solid fa-location-dot"></i> Plaza de la Virgen Blanca, 1 <br>
+                    01001 Vitoria-Gasteiz</p>
+                <p><i class="fa-solid fa-phone"></i> +34 945 000 000</p>
+                <p><i class="fa-solid fa-envelope"></i> info@lpalma.eus</p>
+                <img src="images/mapa.png" alt="mapa">
+            </section>
+
+            <section id="footer-legales">
+                <p>© 2026 Palmatoledo Pans. Todos los derechos reservados.</p>
+                <div>
+                    <a href="#">Aviso Legal</a>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </section>
+        </div>
+    </footer>
+</body>
+
+</html>

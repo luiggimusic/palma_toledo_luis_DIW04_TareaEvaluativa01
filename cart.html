@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<body>
+    <header id="header-principal">
+        <a href="index.html"> <img id="logo" src="images/logo.png" alt="logo"></a>
+        <nav id="navegacion">
+               <a href="index.html" class="nav-link">Inicio</a>
+               <a href="store.html" class="nav-link">Tienda</a>
+               <a href="comparison.html" class="nav-link">Comparar</a>
+               <a href="cart.html" class="nav-link active">Carrito</a>
+        </nav>
+
+        <div id="seccion-derecha">
+            <div id="idioma">
+                <button id="es">ES</button>
+                <button id="eu">EU</button>
+            </div>
+            <div id="iconos">
+                <img src="images/lupa.svg" alt="lupa">
+                <img src="images/carro.svg" alt="carro">
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="carrito-compra">
+            <header>
+                <h1>Carrito de Compra</h1>
+                <p>Revisa tus productos antes de finalizar la compra</p>
+            </header>
+            <div id="contenedor-carrito">
+
+
+                <div class="carrito-grid">
+                    <div class="header-carrito">PRODUCTO</div>
+                    <div class="header-carrito">PRECIO</div>
+                    <div class="header-carrito">CANTIDAD</div>
+                    <div class="header-carrito">TOTAL</div>
+
+                    <div class="producto-item producto">
+                        <img src="images/antiadherente.png" alt="antiadherente">
+                        <div class="info-producto">
+                            <p class="cart-producto">Sartén <br>Antiadherente <br>Pro</p>
+                            <p>28 cm · Aluminio <br>forjado</p>
+                        </div>
+                    </div>
+                    <div class="producto-item precio">79,00 <br>€</div>
+                    <div class="selector-cantidad">
+                        <div>
+                            <button>-</button><span>1</span><button>+</button>
+                        </div>
+                    </div>
+                    <div class="producto-item total">79,00 <br>€ <i class="fa-solid fa-trash"></i></div>
+
+
+                    <div class="producto-item producto">
+                        <img src="images/hierro.png" alt="hierro">
+                        <div class="info-producto">
+                            <p class="cart-producto">Sartén Hierro <br>Fundido</p>
+                            <p>26 cm · Hierro fundido</p>
+                        </div>
+                    </div>
+                    <div class="producto-item precio">89,00 <br>€</div>
+                    <div class="selector-cantidad">
+                        <div>
+                            <button>-</button><span>1</span><button>+</button>
+                        </div>
+                    </div>
+                    <div class="producto-item total">89,00 <br>€ <i class="fa-solid fa-trash"></i></div>
+                </div>
+                <aside id="resumen-pedido">
+                    <h2>Resumen del pedido</h2>
+                    <div>
+                        <p>Subtotal</p>
+                        <p>168,00 €</p>
+                    </div>
+                    <div>
+                        <p>Envío</p>
+                        <p>Gratis</p>
+                    </div>
+                    <div>
+                        <p>IVA (21%)</p>
+                        <p>35,28 €</p>
+                    </div>
+                    <div>
+                        <div id="total">
+
+                            <p>Total</p>
+                            <p>203,28 €</p>
+                        </div>
+                        <button><i class="fa-solid fa-lock"></i> Proceder al Pago</button>
+                        <p id="envio"><i class="fa-solid fa-truck"></i> Envío gratis en pedidos superiores a 50€</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div id="footer-contenido">
+            <section id="footer-tienda">
+                <h2 id="encabezado-footer-tienda">Palmatoledo</h2>
+                <p>Tienda especializada en sartenes y menaje de cocina de alta <br>
+                    gama. Pasión por la gastronomía desde el corazón de Araba.
+                </p>
+                <div id="footer-redes-sociales">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </section>
+            <section id="footer-categorias">
+                <h2 class="encabezado-footer">Categorías</h2>
+                <a href="#">Antiadherente</a>
+                <a href="#">Acero Inoxidable</a>
+                <a href="#">Hierro Fundido</a>
+                <a href="#">Blog y Recetas</a>
+            </section>
+            <section id="footer-contacto">
+                <h2 class="encabezado-footer">Contacto</h2>
+                <p><i class="fa-solid fa-location-dot"></i> Plaza de la Virgen Blanca, 1 <br>
+                    01001 Vitoria-Gasteiz</p>
+                <p><i class="fa-solid fa-phone"></i> +34 945 000 000</p>
+                <p><i class="fa-solid fa-envelope"></i> info@lpalma.eus</p>
+                <img src="images/mapa.png" alt="mapa">
+            </section>
+
+            <section id="footer-legales">
+                <p>© 2026 Palmatoledo Pans. Todos los derechos reservados.</p>
+                <div>
+                    <a href="#">Aviso Legal</a>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </section>
+        </div>
+    </footer>
+</body>
+</html>

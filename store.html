@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<body>
+    <header id="header-principal">
+        <a href="index.html"> <img id="logo" src="images/logo.png" alt="logo"></a>
+        <nav id="navegacion">
+               <a href="index.html" class="nav-link">Inicio</a>
+               <a href="store.html" class="nav-link active">Tienda</a>
+               <a href="comparison.html" class="nav-link">Comparar</a>
+               <a href="cart.html" class="nav-link">Carrito</a>
+        </nav>
+
+        <div id="seccion-derecha">
+            <div id="idioma">
+                <button id="es">ES</button>
+                <button id="eu">EU</button>
+            </div>
+            <div id="iconos">
+                <img src="images/lupa.svg" alt="lupa">
+                <img src="images/carro.svg" alt="carro">
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="store">
+            <header>
+                <h1>Nuestra Tienda</h1>
+                <p>Explora nuestra colección completa de sartenes profesionales</p>
+            </header>
+
+            <aside id="filtros-categorias">
+                <div>
+                    <h2>Filtrar</h2>
+                    <p>Limpiar todo</p>
+                </div>
+                <p class="titulos-filtros">CATEGORÍAS</p>
+                <div id="check-categorias">
+                    <label><input type="checkbox" name="categoria" value="todas">Todas</label>
+                    <label><input type="checkbox" name="categoria" value="antiadherentes">Antiadherentes</label>
+                    <label><input type="checkbox" name="categoria" value="inox">Acero Inoxidable</label>
+                    <label><input type="checkbox" name="categoria" value="hierro">Hierro Fundido</label>
+                    <label><input type="checkbox" name="categoria" value="wok">Wok</label>
+                </div>
+                <div id="rango-precios">
+                    <label class="titulos-filtros" for="precio">PRECIO</label>
+                    <input type="range" id="precio" name="precio" min="20" max="300" step="10">
+                    <div>
+                        <p>€20</p>
+                        <p>€300+</p>
+                    </div>
+                </div>
+                <p class="titulos-filtros">DIÁMETRO</p>
+                <div id="diametros">
+                    <button>20cm</button>
+                    <button>24cm</button>
+                    <button>28cm</button>
+                    <button>32cm</button>
+                </div>
+            </aside>
+            <section id="store-productos">
+                <div id="encabezado-catalogo">
+                    <h2>Todos los Productos</h2>
+                    <div id="ordenar-catalogo">
+                        <p>Ordenar por: </p>
+                        <select name="ordenar">
+                            <option value="destacados">Destacados</option>
+                            <option value="precioAscendente">Precio: Menor a Mayor</option>
+                            <option value="precioDescendente">Precio:Mayor a Menor</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="grid-productos">
+                    <div class="producto">
+                        <div class="area-superior-producto">
+                            <div class="etiquetas-productos">
+                                <p class="antiadherente">ANTIADHERENTE</p>
+                                <p class="best-seller">BEST SELLER</p>
+                            </div>
+                            <img class="imagen-producto" src="images/antiadherente.png" alt="antiadherente">
+                        </div>
+                        <div class="parrafo-producto">
+                            <p class="titulo-producto">Sartén Antiadherente Pro</p>
+                            <p class="linea-producto">Colección Titanium</p>
+                            <p class="detalle-producto">
+                                <i class="fa-solid fa-circle-check"></i> Libre de PFOA
+                                <br><br>
+                                <i class="fa-solid fa-check-double"></i> Triple capa reforzada
+                            </p>
+                        </div>
+                        <div class="footer-producto">
+                            <p class="precio-producto">€45.90</p>
+                            <a href="#" class="carrito"><i class="fa-solid fa-cart-plus"></i></a>
+                        </div>
+                    </div>
+                    <div class="producto">
+                        <div class="area-superior-producto">
+                            <div class="etiquetas-productos">
+                                <p class="inox">ACERO INOXIDABLE</p>
+                                <p></p>
+                            </div>
+                            <img class="imagen-producto" src="images/inox.png" alt="inox">
+                        </div>
+                        <div class="parrafo-producto">
+                            <p class="titulo-producto">Sartén Chef Inox 28cm</p>
+                            <p class="linea-producto">Serie Master</p>
+                            <p class="detalle-producto">
+                                <i class="fa-solid fa-certificate"></i> Acero 18/10
+                                <br><br>
+                                <i class="fa-solid fa-utensils"></i> Apto para horno
+                            </p>
+                        </div>
+                        <div class="footer-producto">
+                            <p class="precio-producto">€62.50</p>
+                            <a href="#" class="carrito"><i class="fa-solid fa-cart-plus"></i></a>
+                        </div>
+                    </div>
+                    <div class="producto">
+                        <div class="area-superior-producto">
+                            <div class="etiquetas-productos">
+                                <p class="hierro">HIERRO FUNDIDO</p>
+                                <p></p>
+                            </div>
+                            <img class="imagen-producto" src="images/hierro.png" alt="hierro">
+                        </div>
+                        <div class="parrafo-producto">
+                            <p class="titulo-producto">Hierro Fundido Tradicional</p>
+                            <p class="linea-producto">Linea Heritage</p>
+                            <p class="detalle-producto">
+                                <i class="fa-solid fa-fire"></i> Retención de calor superior
+                                <br><br>
+                                <i class="fa-solid fa-clock-rotate-left"></i> Garantía de por vida
+                            </p>
+                        </div>
+                        <div class="footer-producto">
+                            <p class="precio-producto">€38.00</p>
+                            <a href="#" class="carrito"><i class="fa-solid fa-cart-plus"></i></a>
+                        </div>
+                    </div>
+                    <div class="producto">
+                        <div class="area-superior-producto">
+                            <div class="etiquetas-productos">
+                                <p class="wok">WOK</p>
+                                <p></p>
+                            </div>
+                            <img class="imagen-producto" src="images/wok.png" alt="wok">
+                        </div>
+                        <div class="parrafo-producto">
+                            <p class="titulo-producto">Wok Oriental Carbon Steel</p>
+                            <p class="linea-producto">Auténtico Sabor</p>
+                            <p class="detalle-producto">
+                                <i class="fa-solid fa-bolt-lightning"></i> Calentamiento rápido
+                                <br><br>
+                                <i class="fa-solid fa-certificate"></i> 30cm diámetro
+                            </p>
+                        </div>
+                        <div class="footer-producto">
+                            <p class="precio-producto">€54.20</p>
+                            <a href="#" class="carrito"><i class="fa-solid fa-cart-plus"></i></a>
+                        </div>
+                    </div>
+                    <div class="producto">
+                        <div class="area-superior-producto">
+                            <div class="etiquetas-productos">
+                                <p class="inox">ACERO INOXIDABLE</p>
+                                <p class="agotado">AGOTADO</p>
+                            </div>
+                            <img class="imagen-producto" src="images/cobre.png" alt="cobre">
+                        </div>
+                        <div class="parrafo-producto">
+                            <p class="titulo-producto">Cazo de cobre Premium</p>
+                            <p class="linea-producto">Edición Limitada</p>
+                            <p class="detalle-producto">
+                                <i class="fa-solid fa-certificate"></i> Conductividad máxima
+                                <br><br>
+                                <i class="fa-solid fa-star"></i> Acabado artesanal
+                            </p>
+                        </div>
+                        <div class="footer-producto">
+                            <p class="precio-producto-inactivo"><s>€120.00</s></p>
+                            <a href="#" class="carrito"><i class="fa-solid fa-cart-plus"></i></a>
+                        </div>
+                    </div>
+                    <div class="producto">
+                        <div class="area-superior-producto">
+                            <div class="etiquetas-productos">
+                                <p class="antiadherente">ANTIADHERENTE</p>
+                                <p class="descuento">-15%</p>
+                            </div>
+                            <img class="imagen-producto" src="images/crepera.png" alt="crepera">
+                        </div>
+                        <div class="parrafo-producto">
+                            <p class="titulo-producto">Crepera Antiadherente</p>
+                            <p class="linea-producto">Especiales</p>
+                            <p class="detalle-producto">
+                                <i class="fa-solid fa-check-double"></i> Borde bajo
+                                <br><br>
+                                <i class="fa-solid fa-certificate"></i> Reparto de calor uniforme
+                            </p>
+                        </div>
+                        <div class="footer-producto">
+                            <p class="precio-producto"><s class="precio-producto-inactivo">€32.00</s> €27.20</p>
+                            <a href="#" class="carrito"><i class="fa-solid fa-cart-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div id="navegacion-paginas">
+                    <button>&lt;</button>
+                    <button id="pagina-1">1</button>
+                    <button>2</button>
+                    <button>3</button>
+                    <button>&gt;</button>
+                </div>
+            </section>
+        </section>
+    </main>
+   <footer>
+        <div id="footer-contenido">
+            <section id="footer-tienda">
+                <h2 id="encabezado-footer-tienda">Palmatoledo</h2>
+                <p>Tienda especializada en sartenes y menaje de cocina de alta <br>
+                    gama. Pasión por la gastronomía desde el corazón de Araba.
+                </p>
+                <div id="footer-redes-sociales">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </section>
+            <section id="footer-categorias">
+                <h2 class="encabezado-footer">Categorías</h2>
+                <a href="#">Antiadherente</a>
+                <a href="#">Acero Inoxidable</a>
+                <a href="#">Hierro Fundido</a>
+                <a href="#">Blog y Recetas</a>
+            </section>
+            <section id="footer-contacto">
+                <h2 class="encabezado-footer">Contacto</h2>
+                <p><i class="fa-solid fa-location-dot"></i> Plaza de la Virgen Blanca, 1 <br>
+                    01001 Vitoria-Gasteiz</p>
+                <p><i class="fa-solid fa-phone"></i> +34 945 000 000</p>
+                <p><i class="fa-solid fa-envelope"></i> info@lpalma.eus</p>
+                <img src="images/mapa.png" alt="mapa">
+            </section>
+
+            <section id="footer-legales">
+                <p>© 2026 Palmatoledo Pans. Todos los derechos reservados.</p>
+                <div>
+                    <a href="#">Aviso Legal</a>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </section>
+        </div>
+    </footer>
+</body>
+
+</html>
